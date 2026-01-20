@@ -1646,3 +1646,72 @@ body.page-upcoming table tr td.logo img{
 .newsi input[type="url"] {
     width: 100% !important;
 }
+
+/* Modern UI Overrides */
+body {
+    font-family: 'Open Sans', sans-serif !important;
+    background-color: #f4f6f9;
+    color: #333;
+}
+h1, h2, h3, h4, h5, h6 {
+    color: #2c3e50;
+    border-bottom: none;
+    font-weight: 600;
+}
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.navbar .nav a {
+    font-weight: 600;
+}
+/* Card Style */
+.card-style, .news, .page-header, .install form {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+    padding: 20px;
+    margin-bottom: 20px;
+    border: none; /* Remove potential old borders */
+}
+/* Specific adjustments for .page-header to behave like a card but keep layout */
+.page-header {
+    height: auto; /* Let content dictate height */
+    overflow: visible; /* Allow shadow */
+}
+
+/* Table Modernization */
+table {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden; /* For border-radius */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border-collapse: separate;
+    border-spacing: 0;
+    border: none;
+}
+table thead {
+    background-color: #f8f9fa;
+    color: #495057;
+}
+table thead th {
+     border-bottom: 2px solid #dee2e6;
+     font-weight: 600;
+}
+table tr:hover {
+    background-color: #f1f3f5;
+}
+table td, table th {
+    border-bottom: 1px solid #dee2e6;
+    padding: 12px 15px; /* More padding */
+}
+table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Buttons */
+.btn, button, input[type="submit"] {
+    border-radius: 4px;
+    box-shadow: none;
+    font-weight: 600;
+    padding: 8px 16px;
+}

@@ -50,6 +50,7 @@ if (isset($_POST['removefilters'])) {
 <html>
 <head>
 <meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
 <meta http-equiv="X-UA-Compatible" content="IE=10" />
 <title><?php print $title; ?> | <?php print $globalName; ?></title>
 <meta name="keywords" content="<?php print $title; ?> spotter live flight tracking tracker map aircraft airline airport history database ads-b acars" />
