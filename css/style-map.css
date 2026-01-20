@@ -554,3 +554,26 @@ body.page-index .leaflet-popup-content-wrapper .details div a{
 	background-color: white;
 }
 
+
+/* Modern Map UI Overrides */
+body.page-index .leaflet-popup-content-wrapper, .leaflet-popup-content-wrapper {
+    border-radius: 8px !important;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23) !important;
+    font-family: 'Open Sans', sans-serif !important;
+    overflow: hidden; /* For border radius */
+}
+body.page-index .leaflet-popup-content-wrapper .title,
+body.page-index .leaflet-popup-content-wrapper .right .callsign-details {
+    border-radius: 0; /* Wrapper handles radius */
+}
+.infobox, .showdetails {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border: none;
+    font-family: 'Open Sans', sans-serif;
+}
+.button {
+     border-radius: 4px;
+     box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+     border: none;
+}
